@@ -6,7 +6,7 @@ REST API built with Node.js, Express and TypeScript. Prisma stores data in Postg
 
 ## Setup
 
-You need Node.js 22.12+ or 24, npm and PostgreSQL. Create an empty database named `announcements`. Open the project folder from the `hw-3` branch or the extracted ZIP archive.
+You need Node.js 22.12+ or 24, npm and PostgreSQL. Create an empty database named `announcements`. Clone the repository or extract the ZIP archive, then open the project folder in a terminal.
 
 ```bash
 npm ci
